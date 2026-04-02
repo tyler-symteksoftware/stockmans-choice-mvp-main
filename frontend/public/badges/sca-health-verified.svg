@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X7 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="2.75375in" height="2.75375in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 2308 2308"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil258 {fill:none}
+    .fil0 {fill:#FEFEFE}
+    .fil257 {fill:#946129}
+    .fil4 {fill:#94662C}
+    .fil256 {fill:#95622A}
+    .fil3 {fill:#95672D}
+    .fil255 {fill:#96632B}
+    .fil2 {fill:#96682E}
+    .fil254 {fill:#97652C}
+    .fil253 {fill:#97662D}
+    .fil5 {fill:#976A2F}
+    .fil252 {fill:#98672E}
+    .fil6 {fill:#986B2F}
+    .fil251 {fill:#99682F}
+    .fil7 {fill:#996C30}
+    .fil250 {fill:#9A692F}
+    .fil8 {fill:#9A6D31}
+    .fil249 {fill:#9B6B30}
+    .fil9 {fill:#9B6E32}
+    .fil248 {fill:#9C6C31}
+    .fil247 {fill:#9C6D32}
+    .fil10 {fill:#9C7033}
+    .fil246 {fill:#9D6E33}
+    .fil11 {fill:#9D7134}
+    .fil245 {fill:#9E6F34}
+    .fil12 {fill:#9E7234}
+    .fil244 {fill:#9F7135}
+    .fil13 {fill:#9F7335}
+    .fil243 {fill:#A07236}
+    .fil14 {fill:#A07436}
+    .fil242 {fill:#A17337}
+    .fil15 {fill:#A17637}
+    .fil241 {fill:#A27438}
+    .fil240 {fill:#A27539}
+    .fil16 {fill:#A27738}
+    .fil239 {fill:#A3773A}
+    .fil17 {fill:#A37839}
+    .fil238 {fill:#A4783A}
+    .fil18 {fill:#A47939}
+    .fil237 {fill:#A5793B}
+    .fil19 {fill:#A57B3A}
+    .fil236 {fill:#A67A3C}
+    .fil20 {fill:#A67C3B}
+    .fil235 {fill:#A77B3D}
+    .fil21 {fill:#A77D3C}
+    .fil234 {fill:#A77D3E}
+    .fil22 {fill:#A87E3D}
+    .fil233 {fill:#A87E3F}
+    .fil23 {fill:#A97F3E}
+    .fil232 {fill:#A97F40}
+    .fil231 {fill:#AA8041}
+    .fil24 {fill:#AA813E}
+    .fil230 {fill:#AB8142}
+    .fil25 {fill:#AB823F}
+    .fil26 {fill:#AC8340}
+    .fil229 {fill:#AC8343}
+    .fil27 {fill:#AD8441}
+    .fil228 {fill:#AD8444}
+    .fil227 {fill:#AD8545}
+    .fil28 {fill:#AE8542}
+    .fil226 {fill:#AE8645}
+    .fil29 {fill:#AF8743}
+    .fil225 {fill:#AF8746}
+    .fil30 {fill:#B08843}
+    .fil224 {fill:#B08947}
+    .fil31 {fill:#B18944}
+    .fil223 {fill:#B18A48}
+    .fil32 {fill:#B28A45}
+    .fil222 {fill:#B28B49}
+    .fil221 {fill:#B28C4A}
+    .fil33 {fill:#B38B46}
+    .fil220 {fill:#B38D4B}
+    .fil34 {fill:#B48D47}
+    .fil219 {fill:#B48E4C}
+    .fil35 {fill:#B58E48}
+    .fil218 {fill:#B5904D}
+    .fil36 {fill:#B68F48}
+    .fil217 {fill:#B6914E}
+    .fil37 {fill:#B79049}
+    .fil216 {fill:#B7924F}
+    .fil38 {fill:#B8914A}
+    .fil215 {fill:#B89350}
+    .fil214 {fill:#B89450}
+    .fil39 {fill:#B9934B}
+    .fil213 {fill:#B99651}
+    .fil40 {fill:#BA944C}
+    .fil212 {fill:#BA9752}
+    .fil41 {fill:#BB954D}
+    .fil211 {fill:#BB9853}
+    .fil42 {fill:#BC964D}
+    .fil210 {fill:#BC9954}
+    .fil43 {fill:#BD974E}
+    .fil209 {fill:#BD9A55}
+    .fil208 {fill:#BD9C56}
+    .fil44 {fill:#BE994F}
+    .fil207 {fill:#BE9D57}
+    .fil45 {fill:#BF9A50}
+    .fil206 {fill:#BF9E58}
+    .fil46 {fill:#C09B51}
+    .fil205 {fill:#C09F59}
+    .fil47 {fill:#C19C52}
+    .fil204 {fill:#C1A05A}
+    .fil48 {fill:#C29D52}
+    .fil203 {fill:#C2A25B}
+    .fil49 {fill:#C39F53}
+    .fil202 {fill:#C3A35C}
+    .fil201 {fill:#C3A45C}
+    .fil50 {fill:#C4A054}
+    .fil200 {fill:#C4A55D}
+    .fil51 {fill:#C5A155}
+    .fil199 {fill:#C5A65E}
+    .fil52 {fill:#C6A256}
+    .fil198 {fill:#C6A85F}
+    .fil53 {fill:#C7A457}
+    .fil54 {fill:#C7A557}
+    .fil197 {fill:#C7A960}
+    .fil55 {fill:#C8A658}
+    .fil196 {fill:#C8AA61}
+    .fil195 {fill:#C8AB62}
+    .fil56 {fill:#C9A759}
+    .fil194 {fill:#C9AC63}
+    .fil57 {fill:#CAA85A}
+    .fil193 {fill:#CAAE64}
+    .fil58 {fill:#CBAA5B}
+    .fil192 {fill:#CBAF65}
+    .fil59 {fill:#CCAB5C}
+    .fil191 {fill:#CCB066}
+    .fil60 {fill:#CDAC5C}
+    .fil190 {fill:#CDB167}
+    .fil61 {fill:#CEAD5D}
+    .fil189 {fill:#CEB267}
+    .fil188 {fill:#CEB468}
+    .fil62 {fill:#CFAE5E}
+    .fil187 {fill:#CFB569}
+    .fil63 {fill:#D0B05F}
+    .fil186 {fill:#D0B66A}
+    .fil64 {fill:#D1B160}
+    .fil185 {fill:#D1B76B}
+    .fil65 {fill:#D2B261}
+    .fil184 {fill:#D2B86C}
+    .fil66 {fill:#D3B361}
+    .fil183 {fill:#D3BA6D}
+    .fil182 {fill:#D3BB6E}
+    .fil67 {fill:#D4B462}
+    .fil181 {fill:#D4BC6F}
+    .fil68 {fill:#D5B663}
+    .fil180 {fill:#D5BD70}
+    .fil69 {fill:#D6B764}
+    .fil179 {fill:#D6BE71}
+    .fil70 {fill:#D7B865}
+    .fil178 {fill:#D7C072}
+    .fil71 {fill:#D8B966}
+    .fil177 {fill:#D8C172}
+    .fil72 {fill:#D9BA66}
+    .fil176 {fill:#D9C273}
+    .fil175 {fill:#D9C374}
+    .fil73 {fill:#DABC67}
+    .fil174 {fill:#DAC475}
+    .fil74 {fill:#DBBD68}
+    .fil173 {fill:#DBC676}
+    .fil75 {fill:#DCBE69}
+    .fil172 {fill:#DCC777}
+    .fil76 {fill:#DDBF6A}
+    .fil171 {fill:#DDC878}
+    .fil77 {fill:#DEC06B}
+    .fil170 {fill:#DEC979}
+    .fil169 {fill:#DECA7A}
+    .fil78 {fill:#DFC26B}
+    .fil168 {fill:#DFCC7B}
+    .fil79 {fill:#E0C36C}
+    .fil167 {fill:#E0CD7C}
+    .fil80 {fill:#E1C46D}
+    .fil166 {fill:#E1CE7D}
+    .fil81 {fill:#E2C56E}
+    .fil165 {fill:#E2CF7D}
+    .fil82 {fill:#E3C66F}
+    .fil164 {fill:#E3D07E}
+    .fil83 {fill:#E4C870}
+    .fil163 {fill:#E4D27F}
+    .fil162 {fill:#E4D380}
+    .fil84 {fill:#E5C970}
+    .fil161 {fill:#E5D481}
+    .fil85 {fill:#E6CA71}
+    .fil160 {fill:#E6D582}
+    .fil86 {fill:#E7CB72}
+    .fil159 {fill:#E7D683}
+    .fil87 {fill:#E8CD73}
+    .fil158 {fill:#E8D785}
+    .fil88 {fill:#E9CE74}
+    .fil157 {fill:#E9D986}
+    .fil156 {fill:#E9DA87}
+    .fil89 {fill:#EACF75}
+    .fil155 {fill:#EADB88}
+    .fil90 {fill:#EBD075}
+    .fil154 {fill:#EBDC89}
+    .fil91 {fill:#ECD176}
+    .fil153 {fill:#ECDD8B}
+    .fil92 {fill:#EDD377}
+    .fil152 {fill:#EDDE8C}
+    .fil151 {fill:#EDDF8D}
+    .fil93 {fill:#EED478}
+    .fil150 {fill:#EEE18E}
+    .fil94 {fill:#EFD579}
+    .fil149 {fill:#EFE28F}
+    .fil95 {fill:#F0D67A}
+    .fil148 {fill:#F0E391}
+    .fil96 {fill:#F1D77A}
+    .fil147 {fill:#F1E492}
+    .fil97 {fill:#F2D97B}
+    .fil146 {fill:#F2E593}
+    .fil145 {fill:#F2E694}
+    .fil98 {fill:#F3DA7C}
+    .fil144 {fill:#F3E796}
+    .fil99 {fill:#F4DB7D}
+    .fil143 {fill:#F4E997}
+    .fil100 {fill:#F5DC7E}
+    .fil142 {fill:#F5EA98}
+    .fil101 {fill:#F6DD7F}
+    .fil141 {fill:#F6EB99}
+    .fil140 {fill:#F6EC9A}
+    .fil102 {fill:#F7DF7F}
+    .fil139 {fill:#F7ED9C}
+    .fil103 {fill:#F8E080}
+    .fil138 {fill:#F8EE9D}
+    .fil104 {fill:#F9E181}
+    .fil105 {fill:#F9E282}
+    .fil106 {fill:#F9E283}
+    .fil107 {fill:#F9E385}
+    .fil137 {fill:#F9EF9E}
+    .fil108 {fill:#FAE486}
+    .fil109 {fill:#FAE587}
+    .fil110 {fill:#FAE588}
+    .fil111 {fill:#FAE68A}
+    .fil112 {fill:#FAE78B}
+    .fil113 {fill:#FAE78C}
+    .fil114 {fill:#FAE88D}
+    .fil136 {fill:#FAF09F}
+    .fil115 {fill:#FBE98F}
+    .fil116 {fill:#FBEA90}
+    .fil117 {fill:#FBEA91}
+    .fil118 {fill:#FBEB92}
+    .fil119 {fill:#FBEC94}
+    .fil120 {fill:#FBEC95}
+    .fil121 {fill:#FBED96}
+    .fil135 {fill:#FBF2A0}
+    .fil134 {fill:#FBF3A2}
+    .fil122 {fill:#FCEE97}
+    .fil123 {fill:#FCEF99}
+    .fil124 {fill:#FCEF9A}
+    .fil125 {fill:#FCF09B}
+    .fil126 {fill:#FCF19C}
+    .fil127 {fill:#FCF19E}
+    .fil128 {fill:#FCF29F}
+    .fil133 {fill:#FCF4A3}
+    .fil129 {fill:#FDF3A0}
+    .fil130 {fill:#FDF4A1}
+    .fil131 {fill:#FDF4A3}
+    .fil132 {fill:#FDF5A4}
+    .fil1 {fill:#332C2C;fill-rule:nonzero}
+   ]]>
+  </style>
+     <clipPath id="id0">
+      <path d="M1154 1778c-199,0 -349,-138 -349,-336l0 -18c0,-63 23,-117 48,-155 14,-21 30,-38 49,-53 21,-18 43,-24 64,-38 0,-22 -44,3 -53,6 -21,6 -36,16 -53,27 -60,38 -112,117 -126,191 -8,42 -12,101 1,143 27,93 64,132 134,183 49,35 159,74 243,74l68 0c47,0 124,-17 158,-32 51,-22 79,-37 120,-70 68,-55 119,-140 119,-262 0,-404 -649,-410 -649,-741 0,-122 104,-195 228,-195 72,0 149,30 188,63 43,36 59,57 82,107 4,9 5,13 8,23 4,8 4,18 13,18 10,0 7,-45 7,-56 0,-31 1,-85 -1,-113 -1,-9 3,-33 -6,-33 -19,0 1,54 -53,36 -23,-8 -45,-20 -69,-30 -68,-27 -97,-37 -182,-37 -20,0 -51,6 -69,10 -17,2 -45,13 -59,20 -34,18 -65,39 -86,71 -47,69 -63,155 -25,248 12,32 42,70 64,93 28,28 56,46 87,70 29,21 65,42 96,61 32,20 67,40 99,59 54,31 141,92 176,139 21,28 48,60 57,99 5,21 13,40 14,65 1,23 3,53 -1,75 -9,54 -16,78 -36,121 -12,26 -49,70 -71,87 -62,47 -127,80 -235,80z"/>
+     </clipPath>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <circle class="fil0" cx="1154" cy="1154" r="1154"/>
+  <g id="_2129010182864">
+   <path class="fil1" d="M293 1040c-3,22 -11,38 -23,49 -12,11 -27,15 -45,14l5 -40c8,1 15,-1 20,-6 6,-4 10,-12 11,-23 1,-9 1,-17 -2,-23 -3,-6 -7,-9 -13,-10 -3,0 -5,0 -7,2 -3,1 -5,2 -6,4 -2,1 -3,4 -5,8 -2,4 -3,7 -4,9 -1,3 -3,7 -5,12 -2,5 -3,9 -4,12 -1,3 -3,6 -6,11 -2,5 -4,9 -7,12 -2,3 -4,5 -8,9 -3,3 -7,6 -10,7 -4,2 -8,3 -13,4 -6,0 -11,0 -17,0 -16,-2 -28,-10 -36,-23 -9,-13 -12,-30 -9,-51 3,-21 10,-36 22,-47 13,-11 27,-15 45,-14l-5 40c-17,-2 -27,7 -30,27 -1,8 0,14 3,20 2,5 6,8 12,9 3,0 6,0 8,-2 3,-1 5,-2 6,-4 2,-2 4,-4 6,-8 2,-4 3,-7 4,-9 1,-3 3,-7 5,-12 2,-6 3,-10 4,-12 1,-3 3,-7 5,-12 3,-5 5,-9 7,-12 2,-2 4,-5 8,-9 3,-3 6,-6 10,-7 3,-2 7,-3 12,-4 5,-1 10,-1 15,0 17,2 29,10 38,24 9,14 12,32 9,55zm1803 273c20,0 36,16 36,36 0,20 -16,36 -36,36 -21,0 -37,-16 -37,-36 0,-20 16,-36 37,-36zm-1891 0c20,0 37,16 37,36 0,20 -17,36 -37,36 -20,0 -36,-16 -36,-36 0,-20 16,-36 36,-36zm40 403l54 -31 -34 -58 -54 31 -18 -31 138 -80 18 31 -55 32 33 58 55 -32 18 31 -137 80 -18 -31zm54 78l120 -104 76 88 -25 22 -52 -61 -23 19 49 57 -24 20 -49 -56 -24 21 52 61 -24 21 -76 -88zm221 141l25 -61 -56 34 31 27zm-24 57l11 -26 -47 -41 -25 15 -27 -25 146 -83 33 29 -62 157 -29 -26zm73 52l79 -138 31 17 -62 110 64 36 -17 29 -95 -54zm176 90l-33 -14 52 -115 -43 -20 13 -30 119 54 -13 30 -43 -20 -52 115zm194 59l14 -61 -65 -15 -14 60 -35 -8 36 -154 35 8 -15 62 66 15 14 -62 35 8 -36 155 -35 -8zm265 19l-44 2 -60 -157 39 -2 42 119 36 -121 37 -1 -50 160zm105 -9l-29 -157 114 -21 6 32 -79 15 6 29 73 -13 5 31 -73 13 6 32 79 -14 6 32 -114 21zm179 -177l-24 9 15 40 24 -10c7,-2 12,-6 15,-12 2,-5 3,-11 0,-16 -2,-6 -6,-10 -11,-12 -5,-3 -11,-2 -19,1zm2 76l20 50 -34 13 -58 -147 63 -25c16,-6 30,-6 43,-1 13,5 22,16 28,30 4,12 4,23 1,35 -4,12 -12,21 -23,28l67 33 -44 17 -63 -33zm185 -24l-32 16 -71 -142 32 -16 71 142zm105 -137l-57 41 32 46 -29 20 -92 -129 91 -65 19 27 -62 44 22 31 58 -41 18 26zm106 -17l-27 23 -104 -120 27 -24 104 121zm41 -42l-119 -104 77 -87 24 21 -53 60 23 20 49 -56 23 21 -49 56 25 21 53 -60 24 21 -77 87zm111 -131l-138 -80 33 -56c12,-21 28,-34 48,-39 21,-6 41,-3 60,8 20,12 32,28 38,49 5,21 2,42 -10,63l-31 55zm-78 -118l-13 24 80 46 14 -24c7,-12 8,-23 5,-35 -3,-12 -11,-21 -23,-28 -11,-7 -23,-8 -35,-5 -12,3 -21,11 -28,22zm-1634 -766l-11 39 -136 -38 -14 51 -35 -10 39 -141 36 10 -15 51 136 38zm66 -139c-13,22 -32,37 -57,44 -24,7 -48,4 -71,-10 -22,-13 -37,-32 -43,-57 -6,-25 -2,-48 11,-71 13,-23 32,-38 57,-44 24,-7 47,-4 70,9 23,14 38,33 44,57 6,25 2,48 -11,72zm-65 5c14,-3 25,-11 33,-24 7,-13 9,-27 5,-41 -4,-14 -13,-25 -26,-33 -14,-8 -28,-10 -42,-7 -14,4 -25,12 -33,25 -7,13 -9,27 -5,41 4,14 13,25 26,33 14,8 27,10 42,6zm73 -271c-9,11 -14,24 -12,39 1,15 8,27 19,37 12,10 26,15 40,14 15,-1 28,-7 38,-19 14,-16 17,-34 10,-56l37 -9c10,33 4,63 -18,89 -18,21 -40,32 -66,35 -25,2 -48,-6 -67,-23 -20,-17 -31,-38 -32,-63 -2,-26 6,-49 24,-69 23,-28 52,-38 85,-31l-4 38c-22,-3 -40,2 -54,18zm160 -82l4 -104 38 -27 -7 113 111 31 -42 30 -93 -27 43 62 -33 23 -102 -146 33 -23 48 68zm239 -33l-87 -77 44 97 -36 16 -73 -162 44 -20 96 86 -1 -129 44 -20 74 162 -36 16 -44 -97 0 117 -25 11zm222 -132l-35 -64 -11 72 46 -8zm33 62l-15 -29 -69 12 -5 32 -41 7 32 -186 49 -8 92 164 -43 8zm173 -3l-70 -114 -2 113 -38 -1 3 -178 44 1 69 114 3 -113 38 1 -3 178 -44 -1zm134 28c-21,-5 -37,-14 -47,-27 -9,-13 -13,-29 -10,-47l40 9c-2,8 0,15 3,21 4,6 12,10 22,13 10,2 18,2 24,0 6,-3 9,-7 11,-12 0,-3 0,-5 -1,-8 -1,-2 -2,-4 -4,-6 -1,-2 -4,-4 -7,-6 -4,-2 -7,-4 -9,-5 -2,-1 -6,-3 -11,-5 -5,-3 -9,-4 -12,-6 -2,-1 -6,-3 -11,-6 -4,-3 -8,-6 -11,-8 -2,-2 -5,-5 -8,-9 -3,-4 -5,-8 -6,-11 -1,-4 -2,-8 -2,-14 -1,-5 0,-10 1,-16 4,-16 12,-27 26,-34 14,-7 31,-9 51,-4 21,5 36,14 45,27 10,12 13,28 11,46l-40 -9c3,-17 -5,-28 -24,-32 -8,-2 -14,-2 -20,0 -5,2 -9,6 -10,11 -1,3 -1,6 0,9 1,2 3,4 4,6 2,2 4,4 8,6 3,3 6,4 9,6 2,1 6,3 11,5 5,3 9,5 12,6 2,1 6,3 11,6 5,3 8,6 11,8 2,2 5,5 8,8 3,4 6,7 7,11 1,4 2,8 2,13 1,4 0,9 -1,15 -4,16 -13,28 -28,35 -14,7 -33,9 -55,4zm285 -44c-13,-8 -27,-10 -41,-5 -14,4 -25,12 -32,26 -8,13 -10,27 -6,42 3,14 12,25 25,33 19,10 38,10 57,-1l16 34c-30,17 -61,17 -91,0 -24,-14 -39,-33 -46,-58 -7,-24 -4,-48 9,-71 13,-22 32,-37 56,-43 25,-6 49,-3 72,10 32,19 48,45 47,79l-38 3c-1,-23 -10,-39 -28,-49zm105 254l45 -53 -57 -49 -45 53 -31 -26 115 -136 31 26 -46 55 57 48 47 -54 30 26 -115 136 -31 -26zm101 122c-15,-21 -21,-45 -17,-70 4,-25 16,-45 37,-61 22,-15 45,-20 70,-15 25,4 46,17 61,38 15,22 21,46 17,71 -4,25 -16,45 -38,60 -21,15 -45,21 -70,16 -24,-4 -45,-17 -60,-39zm21 -62c-2,15 1,28 9,40 9,13 21,20 35,22 15,2 28,-1 41,-10 13,-9 21,-21 23,-36 3,-14 0,-28 -9,-40 -8,-12 -20,-19 -35,-21 -14,-3 -28,1 -41,10 -12,9 -20,21 -23,35zm64 196l-19 -36 157 -82 19 35 -157 83zm179 64c-5,-15 -14,-25 -27,-31 -13,-6 -27,-7 -42,-2 -15,5 -26,14 -32,27 -7,14 -8,27 -3,42 7,20 21,33 43,37l-11 37c-34,-8 -56,-28 -67,-61 -9,-26 -8,-51 3,-74 11,-23 29,-38 54,-47 25,-8 48,-7 71,5 23,11 38,30 47,55 11,35 6,65 -17,90l-31 -23c15,-17 19,-36 12,-55zm-110 146l176 -23 18 129 -36 4 -12 -89 -34 5 11 82 -35 5 -11 -83 -36 5 12 90 -36 4 -17 -129z"/>
+   <g>
+    <g style="clip-path:url(#id0)">
+     <polygon class="fil2" points="722,480 721,480 721,1802 722,1802 "/>
+     <polygon id="1" class="fil3" points="720,480 725,480 725,1802 720,1802 "/>
+     <polygon id="2" class="fil4" points="723,480 728,480 728,1802 723,1802 "/>
+     <polygon id="3" class="fil3" points="726,480 731,480 731,1802 726,1802 "/>
+     <polygon id="4" class="fil2" points="730,480 735,480 735,1802 730,1802 "/>
+     <polygon id="5" class="fil5" points="733,480 738,480 738,1802 733,1802 "/>
+     <polygon id="6" class="fil6" points="736,480 741,480 741,1802 736,1802 "/>
+     <polygon id="7" class="fil7" points="740,480 745,480 745,1802 740,1802 "/>
+     <polygon id="8" class="fil8" points="743,480 748,480 748,1802 743,1802 "/>
+     <polygon id="9" class="fil9" points="746,480 751,480 751,1802 746,1802 "/>
+     <polygon id="10" class="fil10" points="750,480 755,480 755,1802 750,1802 "/>
+     <polygon id="11" class="fil11" points="753,480 758,480 758,1802 753,1802 "/>
+     <polygon id="12" class="fil12" points="756,480 761,480 761,1802 756,1802 "/>
+     <polygon id="13" class="fil13" points="760,480 765,480 765,1802 760,1802 "/>
+     <polygon id="14" class="fil14" points="763,480 768,480 768,1802 763,1802 "/>
+     <polygon id="15" class="fil15" points="766,480 771,480 771,1802 766,1802 "/>
+     <polygon id="16" class="fil16" points="770,480 775,480 775,1802 770,1802 "/>
+     <polygon id="17" class="fil17" points="773,480 778,480 778,1802 773,1802 "/>
+     <polygon id="18" class="fil18" points="776,480 781,480 781,1802 776,1802 "/>
+     <polygon id="19" class="fil19" points="780,480 785,480 785,1802 780,1802 "/>
+     <polygon id="20" class="fil20" points="783,480 788,480 788,1802 783,1802 "/>
+     <polygon id="21" class="fil21" points="786,480 791,480 791,1802 786,1802 "/>
+     <polygon id="22" class="fil22" points="790,480 794,480 794,1802 790,1802 "/>
+     <polygon id="23" class="fil23" points="793,480 798,480 798,1802 793,1802 "/>
+     <polygon id="24" class="fil24" points="796,480 801,480 801,1802 796,1802 "/>
+     <polygon id="25" class="fil25" points="799,480 804,480 804,1802 799,1802 "/>
+     <polygon id="26" class="fil26" points="803,480 808,480 808,1802 803,1802 "/>
+     <polygon id="27" class="fil27" points="806,480 811,480 811,1802 806,1802 "/>
+     <polygon id="28" class="fil28" points="809,480 814,480 814,1802 809,1802 "/>
+     <polygon id="29" class="fil29" points="813,480 818,480 818,1802 813,1802 "/>
+     <polygon id="30" class="fil30" points="816,480 821,480 821,1802 816,1802 "/>
+     <polygon id="31" class="fil31" points="819,480 824,480 824,1802 819,1802 "/>
+     <polygon id="32" class="fil32" points="823,480 828,480 828,1802 823,1802 "/>
+     <polygon id="33" class="fil33" points="826,480 831,480 831,1802 826,1802 "/>
+     <polygon id="34" class="fil34" points="829,480 834,480 834,1802 829,1802 "/>
+     <polygon id="35" class="fil35" points="833,480 838,480 838,1802 833,1802 "/>
+     <polygon id="36" class="fil36" points="836,480 841,480 841,1802 836,1802 "/>
+     <polygon id="37" class="fil37" points="839,480 844,480 844,1802 839,1802 "/>
+     <polygon id="38" class="fil38" points="843,480 848,480 848,1802 843,1802 "/>
+     <polygon id="39" class="fil39" points="846,480 851,480 851,1802 846,1802 "/>
+     <polygon id="40" class="fil40" points="849,480 854,480 854,1802 849,1802 "/>
+     <polygon id="41" class="fil41" points="853,480 858,480 858,1802 853,1802 "/>
+     <polygon id="42" class="fil42" points="856,480 861,480 861,1802 856,1802 "/>
+     <polygon id="43" class="fil43" points="859,480 864,480 864,1802 859,1802 "/>
+     <polygon id="44" class="fil44" points="863,480 868,480 868,1802 863,1802 "/>
+     <polygon id="45" class="fil45" points="866,480 871,480 871,1802 866,1802 "/>
+     <polygon id="46" class="fil46" points="869,480 874,480 874,1802 869,1802 "/>
+     <polygon id="47" class="fil47" points="873,480 878,480 878,1802 873,1802 "/>
+     <polygon id="48" class="fil48" points="876,480 881,480 881,1802 876,1802 "/>
+     <polygon id="49" class="fil49" points="879,480 884,480 884,1802 879,1802 "/>
+     <polygon id="50" class="fil50" points="882,480 887,480 887,1802 882,1802 "/>
+     <polygon id="51" class="fil51" points="886,480 891,480 891,1802 886,1802 "/>
+     <polygon id="52" class="fil52" points="889,480 894,480 894,1802 889,1802 "/>
+     <polygon id="53" class="fil53" points="892,480 897,480 897,1802 892,1802 "/>
+     <polygon id="54" class="fil54" points="896,480 901,480 901,1802 896,1802 "/>
+     <polygon id="55" class="fil55" points="899,480 904,480 904,1802 899,1802 "/>
+     <polygon id="56" class="fil56" points="902,480 907,480 907,1802 902,1802 "/>
+     <polygon id="57" class="fil57" points="906,480 911,480 911,1802 906,1802 "/>
+     <polygon id="58" class="fil58" points="909,480 914,480 914,1802 909,1802 "/>
+     <polygon id="59" class="fil59" points="912,480 917,480 917,1802 912,1802 "/>
+     <polygon id="60" class="fil60" points="916,480 921,480 921,1802 916,1802 "/>
+     <polygon id="61" class="fil61" points="919,480 924,480 924,1802 919,1802 "/>
+     <polygon id="62" class="fil62" points="922,480 927,480 927,1802 922,1802 "/>
+     <polygon id="63" class="fil63" points="926,480 931,480 931,1802 926,1802 "/>
+     <polygon id="64" class="fil64" points="929,480 934,480 934,1802 929,1802 "/>
+     <polygon id="65" class="fil65" points="932,480 937,480 937,1802 932,1802 "/>
+     <polygon id="66" class="fil66" points="936,480 941,480 941,1802 936,1802 "/>
+     <polygon id="67" class="fil67" points="939,480 944,480 944,1802 939,1802 "/>
+     <polygon id="68" class="fil68" points="942,480 947,480 947,1802 942,1802 "/>
+     <polygon id="69" class="fil69" points="946,480 951,480 951,1802 946,1802 "/>
+     <polygon id="70" class="fil70" points="949,480 954,480 954,1802 949,1802 "/>
+     <polygon id="71" class="fil71" points="952,480 957,480 957,1802 952,1802 "/>
+     <polygon id="72" class="fil72" points="956,480 961,480 961,1802 956,1802 "/>
+     <polygon id="73" class="fil73" points="959,480 964,480 964,1802 959,1802 "/>
+     <polygon id="74" class="fil74" points="962,480 967,480 967,1802 962,1802 "/>
+     <polygon id="75" class="fil75" points="966,480 970,480 970,1802 966,1802 "/>
+     <polygon id="76" class="fil76" points="969,480 974,480 974,1802 969,1802 "/>
+     <polygon id="77" class="fil77" points="972,480 977,480 977,1802 972,1802 "/>
+     <polygon id="78" class="fil78" points="975,480 980,480 980,1802 975,1802 "/>
+     <polygon id="79" class="fil79" points="979,480 984,480 984,1802 979,1802 "/>
+     <polygon id="80" class="fil80" points="982,480 987,480 987,1802 982,1802 "/>
+     <polygon id="81" class="fil81" points="985,480 990,480 990,1802 985,1802 "/>
+     <polygon id="82" class="fil82" points="989,480 994,480 994,1802 989,1802 "/>
+     <polygon id="83" class="fil83" points="992,480 997,480 997,1802 992,1802 "/>
+     <polygon id="84" class="fil84" points="995,480 1000,480 1000,1802 995,1802 "/>
+     <polygon id="85" class="fil85" points="999,480 1004,480 1004,1802 999,1802 "/>
+     <polygon id="86" class="fil86" points="1002,480 1007,480 1007,1802 1002,1802 "/>
+     <polygon id="87" class="fil87" points="1005,480 1010,480 1010,1802 1005,1802 "/>
+     <polygon id="88" class="fil88" points="1009,480 1014,480 1014,1802 1009,1802 "/>
+     <polygon id="89" class="fil89" points="1012,480 1017,480 1017,1802 1012,1802 "/>
+     <polygon id="90" class="fil90" points="1015,480 1020,480 1020,1802 1015,1802 "/>
+     <polygon id="91" class="fil91" points="1019,480 1024,480 1024,1802 1019,1802 "/>
+     <polygon id="92" class="fil92" points="1022,480 1027,480 1027,1802 1022,1802 "/>
+     <polygon id="93" class="fil93" points="1025,480 1030,480 1030,1802 1025,1802 "/>
+     <polygon id="94" class="fil94" points="1029,480 1034,480 1034,1802 1029,1802 "/>
+     <polygon id="95" class="fil95" points="1032,480 1037,480 1037,1802 1032,1802 "/>
+     <polygon id="96" class="fil96" points="1035,480 1040,480 1040,1802 1035,1802 "/>
+     <polygon id="97" class="fil97" points="1039,480 1044,480 1044,1802 1039,1802 "/>
+     <polygon id="98" class="fil98" points="1042,480 1047,480 1047,1802 1042,1802 "/>
+     <polygon id="99" class="fil99" points="1045,480 1050,480 1050,1802 1045,1802 "/>
+     <polygon id="100" class="fil100" points="1049,480 1054,480 1054,1802 1049,1802 "/>
+     <polygon id="101" class="fil101" points="1052,480 1057,480 1057,1802 1052,1802 "/>
+     <polygon id="102" class="fil102" points="1055,480 1060,480 1060,1802 1055,1802 "/>
+     <polygon id="103" class="fil103" points="1059,480 1063,480 1063,1802 1059,1802 "/>
+     <polygon id="104" class="fil104" points="1062,480 1067,480 1067,1802 1062,1802 "/>
+     <polygon id="105" class="fil105" points="1065,480 1070,480 1070,1802 1065,1802 "/>
+     <polygon id="106" class="fil106" points="1068,480 1073,480 1073,1802 1068,1802 "/>
+     <polygon id="107" class="fil107" points="1072,480 1077,480 1077,1802 1072,1802 "/>
+     <polygon id="108" class="fil108" points="1075,480 1080,480 1080,1802 1075,1802 "/>
+     <polygon id="109" class="fil109" points="1078,480 1083,480 1083,1802 1078,1802 "/>
+     <polygon id="110" class="fil110" points="1082,480 1087,480 1087,1802 1082,1802 "/>
+     <polygon id="111" class="fil111" points="1085,480 1090,480 1090,1802 1085,1802 "/>
+     <polygon id="112" class="fil112" points="1088,480 1093,480 1093,1802 1088,1802 "/>
+     <polygon id="113" class="fil113" points="1092,480 1097,480 1097,1802 1092,1802 "/>
+     <polygon id="114" class="fil114" points="1095,480 1100,480 1100,1802 1095,1802 "/>
+     <polygon id="115" class="fil115" points="1098,480 1103,480 1103,1802 1098,1802 "/>
+     <polygon id="116" class="fil116" points="1102,480 1107,480 1107,1802 1102,1802 "/>
+     <polygon id="117" class="fil117" points="1105,480 1110,480 1110,1802 1105,1802 "/>
+     <polygon id="118" class="fil118" points="1108,480 1113,480 1113,1802 1108,1802 "/>
+     <polygon id="119" class="fil119" points="1112,480 1117,480 1117,1802 1112,1802 "/>
+     <polygon id="120" class="fil120" points="1115,480 1120,480 1120,1802 1115,1802 "/>
+     <polygon id="121" class="fil121" points="1118,480 1123,480 1123,1802 1118,1802 "/>
+     <polygon id="122" class="fil122" points="1122,480 1127,480 1127,1802 1122,1802 "/>
+     <polygon id="123" class="fil123" points="1125,480 1130,480 1130,1802 1125,1802 "/>
+     <polygon id="124" class="fil124" points="1128,480 1133,480 1133,1802 1128,1802 "/>
+     <polygon id="125" class="fil125" points="1132,480 1137,480 1137,1802 1132,1802 "/>
+     <polygon id="126" class="fil126" points="1135,480 1140,480 1140,1802 1135,1802 "/>
+     <polygon id="127" class="fil127" points="1138,480 1143,480 1143,1802 1138,1802 "/>
+     <polygon id="128" class="fil128" points="1142,480 1147,480 1147,1802 1142,1802 "/>
+     <polygon id="129" class="fil129" points="1145,480 1150,480 1150,1802 1145,1802 "/>
+     <polygon id="130" class="fil130" points="1148,480 1153,480 1153,1802 1148,1802 "/>
+     <polygon id="131" class="fil131" points="1151,480 1156,480 1156,1802 1151,1802 "/>
+     <polygon id="132" class="fil132" points="1155,480 1160,480 1160,1802 1155,1802 "/>
+     <polygon id="133" class="fil133" points="1158,480 1163,480 1163,1802 1158,1802 "/>
+     <polygon id="134" class="fil134" points="1161,480 1166,480 1166,1802 1161,1802 "/>
+     <polygon id="135" class="fil135" points="1165,480 1170,480 1170,1802 1165,1802 "/>
+     <polygon id="136" class="fil136" points="1168,480 1173,480 1173,1802 1168,1802 "/>
+     <polygon id="137" class="fil137" points="1171,480 1176,480 1176,1802 1171,1802 "/>
+     <polygon id="138" class="fil138" points="1175,480 1180,480 1180,1802 1175,1802 "/>
+     <polygon id="139" class="fil139" points="1178,480 1183,480 1183,1802 1178,1802 "/>
+     <polygon id="140" class="fil140" points="1181,480 1186,480 1186,1802 1181,1802 "/>
+     <polygon id="141" class="fil141" points="1185,480 1190,480 1190,1802 1185,1802 "/>
+     <polygon id="142" class="fil142" points="1188,480 1193,480 1193,1802 1188,1802 "/>
+     <polygon id="143" class="fil143" points="1191,480 1196,480 1196,1802 1191,1802 "/>
+     <polygon id="144" class="fil144" points="1195,480 1200,480 1200,1802 1195,1802 "/>
+     <polygon id="145" class="fil145" points="1198,480 1203,480 1203,1802 1198,1802 "/>
+     <polygon id="146" class="fil146" points="1201,480 1206,480 1206,1802 1201,1802 "/>
+     <polygon id="147" class="fil147" points="1205,480 1210,480 1210,1802 1205,1802 "/>
+     <polygon id="148" class="fil148" points="1208,480 1213,480 1213,1802 1208,1802 "/>
+     <polygon id="149" class="fil149" points="1211,480 1216,480 1216,1802 1211,1802 "/>
+     <polygon id="150" class="fil150" points="1215,480 1220,480 1220,1802 1215,1802 "/>
+     <polygon id="151" class="fil151" points="1218,480 1223,480 1223,1802 1218,1802 "/>
+     <polygon id="152" class="fil152" points="1221,480 1226,480 1226,1802 1221,1802 "/>
+     <polygon id="153" class="fil153" points="1225,480 1230,480 1230,1802 1225,1802 "/>
+     <polygon id="154" class="fil154" points="1228,480 1233,480 1233,1802 1228,1802 "/>
+     <polygon id="155" class="fil155" points="1231,480 1236,480 1236,1802 1231,1802 "/>
+     <polygon id="156" class="fil156" points="1235,480 1239,480 1239,1802 1235,1802 "/>
+     <polygon id="157" class="fil157" points="1238,480 1243,480 1243,1802 1238,1802 "/>
+     <polygon id="158" class="fil158" points="1241,480 1246,480 1246,1802 1241,1802 "/>
+     <polygon id="159" class="fil159" points="1244,480 1249,480 1249,1802 1244,1802 "/>
+     <polygon id="160" class="fil160" points="1248,480 1253,480 1253,1802 1248,1802 "/>
+     <polygon id="161" class="fil161" points="1251,480 1256,480 1256,1802 1251,1802 "/>
+     <polygon id="162" class="fil162" points="1254,480 1259,480 1259,1802 1254,1802 "/>
+     <polygon id="163" class="fil163" points="1258,480 1263,480 1263,1802 1258,1802 "/>
+     <polygon id="164" class="fil164" points="1261,480 1266,480 1266,1802 1261,1802 "/>
+     <polygon id="165" class="fil165" points="1264,480 1269,480 1269,1802 1264,1802 "/>
+     <polygon id="166" class="fil166" points="1268,480 1273,480 1273,1802 1268,1802 "/>
+     <polygon id="167" class="fil167" points="1271,480 1276,480 1276,1802 1271,1802 "/>
+     <polygon id="168" class="fil168" points="1274,480 1279,480 1279,1802 1274,1802 "/>
+     <polygon id="169" class="fil169" points="1278,480 1283,480 1283,1802 1278,1802 "/>
+     <polygon id="170" class="fil170" points="1281,480 1286,480 1286,1802 1281,1802 "/>
+     <polygon id="171" class="fil171" points="1284,480 1289,480 1289,1802 1284,1802 "/>
+     <polygon id="172" class="fil172" points="1288,480 1293,480 1293,1802 1288,1802 "/>
+     <polygon id="173" class="fil173" points="1291,480 1296,480 1296,1802 1291,1802 "/>
+     <polygon id="174" class="fil174" points="1294,480 1299,480 1299,1802 1294,1802 "/>
+     <polygon id="175" class="fil175" points="1298,480 1303,480 1303,1802 1298,1802 "/>
+     <polygon id="176" class="fil176" points="1301,480 1306,480 1306,1802 1301,1802 "/>
+     <polygon id="177" class="fil177" points="1304,480 1309,480 1309,1802 1304,1802 "/>
+     <polygon id="178" class="fil178" points="1308,480 1313,480 1313,1802 1308,1802 "/>
+     <polygon id="179" class="fil179" points="1311,480 1316,480 1316,1802 1311,1802 "/>
+     <polygon id="180" class="fil180" points="1314,480 1319,480 1319,1802 1314,1802 "/>
+     <polygon id="181" class="fil181" points="1318,480 1323,480 1323,1802 1318,1802 "/>
+     <polygon id="182" class="fil182" points="1321,480 1326,480 1326,1802 1321,1802 "/>
+     <polygon id="183" class="fil183" points="1324,480 1329,480 1329,1802 1324,1802 "/>
+     <polygon id="184" class="fil184" points="1328,480 1332,480 1332,1802 1328,1802 "/>
+     <polygon id="185" class="fil185" points="1331,480 1336,480 1336,1802 1331,1802 "/>
+     <polygon id="186" class="fil186" points="1334,480 1339,480 1339,1802 1334,1802 "/>
+     <polygon id="187" class="fil187" points="1337,480 1342,480 1342,1802 1337,1802 "/>
+     <polygon id="188" class="fil188" points="1341,480 1346,480 1346,1802 1341,1802 "/>
+     <polygon id="189" class="fil189" points="1344,480 1349,480 1349,1802 1344,1802 "/>
+     <polygon id="190" class="fil190" points="1347,480 1352,480 1352,1802 1347,1802 "/>
+     <polygon id="191" class="fil191" points="1351,480 1356,480 1356,1802 1351,1802 "/>
+     <polygon id="192" class="fil192" points="1354,480 1359,480 1359,1802 1354,1802 "/>
+     <polygon id="193" class="fil193" points="1357,480 1362,480 1362,1802 1357,1802 "/>
+     <polygon id="194" class="fil194" points="1361,480 1366,480 1366,1802 1361,1802 "/>
+     <polygon id="195" class="fil195" points="1364,480 1369,480 1369,1802 1364,1802 "/>
+     <polygon id="196" class="fil196" points="1367,480 1372,480 1372,1802 1367,1802 "/>
+     <polygon id="197" class="fil197" points="1371,480 1376,480 1376,1802 1371,1802 "/>
+     <polygon id="198" class="fil198" points="1374,480 1379,480 1379,1802 1374,1802 "/>
+     <polygon id="199" class="fil199" points="1377,480 1382,480 1382,1802 1377,1802 "/>
+     <polygon id="200" class="fil200" points="1381,480 1386,480 1386,1802 1381,1802 "/>
+     <polygon id="201" class="fil201" points="1384,480 1389,480 1389,1802 1384,1802 "/>
+     <polygon id="202" class="fil202" points="1387,480 1392,480 1392,1802 1387,1802 "/>
+     <polygon id="203" class="fil203" points="1391,480 1396,480 1396,1802 1391,1802 "/>
+     <polygon id="204" class="fil204" points="1394,480 1399,480 1399,1802 1394,1802 "/>
+     <polygon id="205" class="fil205" points="1397,480 1402,480 1402,1802 1397,1802 "/>
+     <polygon id="206" class="fil206" points="1401,480 1406,480 1406,1802 1401,1802 "/>
+     <polygon id="207" class="fil207" points="1404,480 1409,480 1409,1802 1404,1802 "/>
+     <polygon id="208" class="fil208" points="1407,480 1412,480 1412,1802 1407,1802 "/>
+     <polygon id="209" class="fil209" points="1411,480 1416,480 1416,1802 1411,1802 "/>
+     <polygon id="210" class="fil210" points="1414,480 1419,480 1419,1802 1414,1802 "/>
+     <polygon id="211" class="fil211" points="1417,480 1422,480 1422,1802 1417,1802 "/>
+     <polygon id="212" class="fil212" points="1420,480 1425,480 1425,1802 1420,1802 "/>
+     <polygon id="213" class="fil213" points="1424,480 1429,480 1429,1802 1424,1802 "/>
+     <polygon id="214" class="fil214" points="1427,480 1432,480 1432,1802 1427,1802 "/>
+     <polygon id="215" class="fil215" points="1430,480 1435,480 1435,1802 1430,1802 "/>
+     <polygon id="216" class="fil216" points="1434,480 1439,480 1439,1802 1434,1802 "/>
+     <polygon id="217" class="fil217" points="1437,480 1442,480 1442,1802 1437,1802 "/>
+     <polygon id="218" class="fil218" points="1440,480 1445,480 1445,1802 1440,1802 "/>
+     <polygon id="219" class="fil219" points="1444,480 1449,480 1449,1802 1444,1802 "/>
+     <polygon id="220" class="fil220" points="1447,480 1452,480 1452,1802 1447,1802 "/>
+     <polygon id="221" class="fil221" points="1450,480 1455,480 1455,1802 1450,1802 "/>
+     <polygon id="222" class="fil222" points="1454,480 1459,480 1459,1802 1454,1802 "/>
+     <polygon id="223" class="fil223" points="1457,480 1462,480 1462,1802 1457,1802 "/>
+     <polygon id="224" class="fil224" points="1460,480 1465,480 1465,1802 1460,1802 "/>
+     <polygon id="225" class="fil225" points="1464,480 1469,480 1469,1802 1464,1802 "/>
+     <polygon id="226" class="fil226" points="1467,480 1472,480 1472,1802 1467,1802 "/>
+     <polygon id="227" class="fil227" points="1470,480 1475,480 1475,1802 1470,1802 "/>
+     <polygon id="228" class="fil228" points="1474,480 1479,480 1479,1802 1474,1802 "/>
+     <polygon id="229" class="fil229" points="1477,480 1482,480 1482,1802 1477,1802 "/>
+     <polygon id="230" class="fil230" points="1480,480 1485,480 1485,1802 1480,1802 "/>
+     <polygon id="231" class="fil231" points="1484,480 1489,480 1489,1802 1484,1802 "/>
+     <polygon id="232" class="fil232" points="1487,480 1492,480 1492,1802 1487,1802 "/>
+     <polygon id="233" class="fil233" points="1490,480 1495,480 1495,1802 1490,1802 "/>
+     <polygon id="234" class="fil234" points="1494,480 1499,480 1499,1802 1494,1802 "/>
+     <polygon id="235" class="fil235" points="1497,480 1502,480 1502,1802 1497,1802 "/>
+     <polygon id="236" class="fil236" points="1500,480 1505,480 1505,1802 1500,1802 "/>
+     <polygon id="237" class="fil237" points="1504,480 1508,480 1508,1802 1504,1802 "/>
+     <polygon id="238" class="fil238" points="1507,480 1512,480 1512,1802 1507,1802 "/>
+     <polygon id="239" class="fil239" points="1510,480 1515,480 1515,1802 1510,1802 "/>
+     <polygon id="240" class="fil240" points="1513,480 1518,480 1518,1802 1513,1802 "/>
+     <polygon id="241" class="fil241" points="1517,480 1522,480 1522,1802 1517,1802 "/>
+     <polygon id="242" class="fil242" points="1520,480 1525,480 1525,1802 1520,1802 "/>
+     <polygon id="243" class="fil243" points="1523,480 1528,480 1528,1802 1523,1802 "/>
+     <polygon id="244" class="fil244" points="1527,480 1532,480 1532,1802 1527,1802 "/>
+     <polygon id="245" class="fil245" points="1530,480 1535,480 1535,1802 1530,1802 "/>
+     <polygon id="246" class="fil246" points="1533,480 1538,480 1538,1802 1533,1802 "/>
+     <polygon id="247" class="fil247" points="1537,480 1542,480 1542,1802 1537,1802 "/>
+     <polygon id="248" class="fil248" points="1540,480 1545,480 1545,1802 1540,1802 "/>
+     <polygon id="249" class="fil249" points="1543,480 1548,480 1548,1802 1543,1802 "/>
+     <polygon id="250" class="fil250" points="1547,480 1552,480 1552,1802 1547,1802 "/>
+     <polygon id="251" class="fil251" points="1550,480 1555,480 1555,1802 1550,1802 "/>
+     <polygon id="252" class="fil252" points="1553,480 1558,480 1558,1802 1553,1802 "/>
+     <polygon id="253" class="fil253" points="1557,480 1562,480 1562,1802 1557,1802 "/>
+     <polygon id="254" class="fil254" points="1560,480 1565,480 1565,1802 1560,1802 "/>
+     <polygon id="255" class="fil255" points="1563,480 1568,480 1568,1802 1563,1802 "/>
+     <polygon id="256" class="fil256" points="1567,480 1572,480 1572,1802 1567,1802 "/>
+     <polygon id="257" class="fil257" points="1570,480 1575,480 1575,1802 1570,1802 "/>
+     <polygon id="258" class="fil256" points="1573,480 1578,480 1578,1802 1573,1802 "/>
+     <polygon id="259" class="fil255" points="1577,480 1577,480 1577,1802 1577,1802 "/>
+    </g>
+   </g>
+   <path class="fil258" d="M1151 171c536,0 971,435 971,970 0,536 -435,971 -971,971 -535,0 -970,-435 -970,-971 0,-535 435,-970 970,-970z"/>
+  </g>
+ </g>
+</svg>

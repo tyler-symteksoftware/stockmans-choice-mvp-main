@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Stockmans Choice design tokens */
+:root {
+  --background: #FEFDFE;
+  --foreground: #393737;
+  --background-warm: #dad1c5;
+  --surface-muted: #F0E8D9;
+  --primary: #9B703D;
+  --primary-hover: #8a6535;
+  --accent: #C1A162;
+  --ink: #393737;
+  --ink-muted: #6b6b6b;
+  --border: #e5e0d5;
+  /* Header: gold strip + dark nav (#171200) */
+  --header-gold-strip: #c9a227;
+  --header-bg: #171200;
+  --header-text: #bb771d;
+  --header-text-hover: #ffffff;
+  --color-status-active-bg: #e8f5e9;
+  --color-status-active-text: #2e7d32;
+  --color-status-closed-bg: #fff8e1;
+  --color-status-closed-text: #f57c00;
+  --color-status-withdrawn-bg: #ffebee;
+  --color-status-withdrawn-text: #c62828;
+  --color-status-success-bg: #e8f5e9;
+  --color-status-success-text: #2e7d32;
+  --color-surface-muted: var(--surface-muted);
+  /* Page / section headings (Avenir stack + brand brown) */
+  --page-heading-color: rgb(115, 56, 22);
+  --font-page-heading: "Avenir Next", Avenir, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-adineue), system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+}
+
+@font-face {
+  font-family: "adineue PRO";
+  src: url("/fonts/adinue-PRO-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-adineue: "adineue PRO", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-adineue);
+  overflow-x: clip;
+}
+
+/* Header nav and gold strip — explicit classes so colors always apply */
+.sca-header-gold-strip {
+  width: 100%;
+  height: 6px;
+  background-color: #bb771d;
+}
+.sca-header-bar {
+  background-color: #171200;
+}
+
+.sca-page-heading {
+  font-family: var(--font-page-heading);
+  color: var(--page-heading-color);
+}
+
+/* Realtime bid update flash */
+@keyframes price-flash {
+  0% { color: #4ade80; }
+  100% { color: var(--accent); }
+}
+.animate-price-flash {
+  animation: price-flash 1.2s ease-out;
+}
